@@ -1,1 +1,21 @@
-PLACEHOLDER
+{
+  "collection_time": "2026-12-02T15:13:37Z",
+  "spot": 7424.37,
+  "underlying": "SPX",
+  "qualifying_puts": [
+    {
+      "strike": 7200,
+      "expiry": "2026-12-07",
+      "delta": -0.09047,
+      "gamma": 0.0009966,
+      "theta": -2.3644,
+      "vega": 1.515,
+      "iv": 0.18474,
+      "bid": 6.9,
+      "ask": 7.1,
+      "mid": 7.0,
+      "volume": 50,
+      "open_interest": 603
+    }
+  ]
+}
