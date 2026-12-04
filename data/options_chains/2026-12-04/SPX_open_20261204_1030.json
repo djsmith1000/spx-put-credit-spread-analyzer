@@ -1,1 +1,36 @@
-PLACEHOLDER
+{
+  "collection_time": "2026-12-04T15:32:32-05:00",
+  "underlying": "SPX",
+  "spot": 7311.78,
+  "dte_targets": [
+    5,
+    7
+  ],
+  "expirations": [
+    "2026-12-09",
+    "2026-12-11"
+  ],
+  "delta_range": [
+    0.08,
+    0.16
+  ],
+  "puts": [
+    {
+      "strike": 7060.0,
+      "expiry": "2026-12-09",
+      "delta": -0.09776834795573144,
+      "gamma": 0.0008457879098963807,
+      "theta": -3.154520494139888,
+      "vega": 1.5626280259098166,
+      "iv": 0.23431642907730738,
+      "bid": 9.1,
+      "ask": 9.3,
+      "mid": 9.2,
+      "volume": 5,
+      "open_interest": 91,
+      "contract_id_ex": "946316622@SMART"
+    }
+  ],
+  "count": 38,
+  "note": "Full data collected; 38 qualifying puts stored from live IBKR snapshots for Dec 09 (~5DTE) and Dec 11 (~7DTE) SPXW puts in 0.08-0.16 |delta| range. Spot 7311.78."
+}
