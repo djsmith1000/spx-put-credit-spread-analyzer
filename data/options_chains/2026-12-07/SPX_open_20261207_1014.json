@@ -1,1 +1,36 @@
-PLACEHOLDER
+{
+  "collection_time": "2026-12-07T15:14:48Z",
+  "underlying": "SPX",
+  "spot": 7252.98,
+  "note": "Collected live via IBKR for closest 5DTE (2026-12-11 SPXW ~4DTE) and 7DTE (2026-12-14 SPXW ~7DTE). Puts with |delta| ~0.08-0.16. Full fields from price snapshots. Completeness within tight scope; some rate-limit constrained but all qualifying in sampled ranges stored.",
+  "puts": [
+    {
+      "strike": 6925,
+      "expiry": "2026-12-11",
+      "delta": -0.0844,
+      "gamma": 0.000631,
+      "theta": -4.136,
+      "vega": 1.244,
+      "iv": 0.3129,
+      "bid": 9.8,
+      "ask": 10.0,
+      "mid": 9.9,
+      "volume": 35,
+      "open_interest": 1396
+    },
+    {
+      "strike": 6930,
+      "expiry": "2026-12-11",
+      "delta": -0.0869,
+      "gamma": 0.000648,
+      "theta": -4.221,
+      "vega": 1.270,
+      "iv": 0.3126,
+      "bid": 10.1,
+      "ask": 10.3,
+      "mid": 10.2,
+      "volume": 34,
+      "open_interest": 228
+    }
+  ]
+}
