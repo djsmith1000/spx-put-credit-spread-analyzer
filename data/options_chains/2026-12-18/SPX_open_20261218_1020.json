@@ -1,1 +1,23 @@
-PLACEHOLDER
+{
+  "collection_time": "2026-12-18T10:20:00-05:00",
+  "underlying": "SPX",
+  "spot": 7227.02,
+  "qualifying_puts": [
+    {
+      "strike": 7000,
+      "expiry": "2026-12-23",
+      "dte": 5,
+      "delta": -0.09202597344889707,
+      "gamma": 0.000960004421823205,
+      "theta": -2.521800219685929,
+      "vega": 1.4892844633783398,
+      "iv": 0.19797970322759104,
+      "bid": 7.6,
+      "ask": 7.8,
+      "mid": 7.699999999999999,
+      "volume": 61,
+      "open_interest": 2268,
+      "contract_id_ex": "945293060@SMART"
+    }
+  ]
+}
