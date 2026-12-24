@@ -1,1 +1,30 @@
-PLACEHOLDER
+{
+  "collection_time": "2026-12-24T15:10:56Z",
+  "spot": 7419.37,
+  "underlying": "SPX",
+  "expirations": ["20261229", "20261231"],
+  "puts": [
+    {"strike": 7310, "expiry": "20261229", "delta": -0.0998, "gamma": 0.001904, "theta": -1.407, "vega": 1.676, "iv": 0.1034, "bid": 4.2, "ask": 4.4, "mid": 4.3, "volume": 68, "open_interest": 116},
+    {"strike": 7315, "expiry": "20261229", "delta": -0.1070, "gamma": 0.002028, "theta": -1.467, "vega": 1.757, "iv": 0.1019, "bid": 4.5, "ask": 4.7, "mid": 4.6, "volume": 33, "open_interest": 274},
+    {"strike": 7320, "expiry": "20261229", "delta": -0.1143, "gamma": 0.002151, "theta": -1.525, "vega": 1.836, "iv": 0.1004, "bid": 4.8, "ask": 5.0, "mid": 4.9, "volume": 30, "open_interest": 97},
+    {"strike": 7325, "expiry": "20261229", "delta": -0.1227, "gamma": 0.002290, "theta": -1.588, "vega": 1.922, "iv": 0.0992, "bid": 5.2, "ask": 5.4, "mid": 5.3, "volume": 85, "open_interest": 255},
+    {"strike": 7330, "expiry": "20261229", "delta": -0.1315, "gamma": 0.002435, "theta": -1.647, "vega": 2.009, "iv": 0.0979, "bid": 5.6, "ask": 5.7, "mid": 5.65, "volume": 62, "open_interest": 145},
+    {"strike": 7335, "expiry": "20261229", "delta": -0.1414, "gamma": 0.002598, "theta": -1.710, "vega": 2.104, "iv": 0.0964, "bid": 6.0, "ask": 6.2, "mid": 6.1, "volume": 28, "open_interest": 103},
+    {"strike": 7340, "expiry": "20261229", "delta": -0.1505, "gamma": 0.002765, "theta": -1.764, "vega": 2.187, "iv": 0.0953, "bid": 6.5, "ask": 6.6, "mid": 6.55, "volume": 57, "open_interest": 67},
+    {"strike": 7345, "expiry": "20261229", "delta": -0.1592, "gamma": 0.002919, "theta": -1.801, "vega": 2.263, "iv": 0.0939, "bid": 7.0, "ask": 7.1, "mid": 7.05, "volume": 77, "open_interest": 363},
+    {"strike": 7235, "expiry": "20261231", "delta": -0.0893, "gamma": 0.001062, "theta": -1.578, "vega": 1.789, "iv": 0.1451, "bid": 6.1, "ask": 6.3, "mid": 6.2, "volume": 68, "open_interest": 632},
+    {"strike": 7240, "expiry": "20261231", "delta": -0.0929, "gamma": 0.001104, "theta": -1.611, "vega": 1.839, "iv": 0.1445, "bid": 6.4, "ask": 6.5, "mid": 6.45, "volume": 57, "open_interest": 265},
+    {"strike": 7245, "expiry": "20261231", "delta": -0.0965, "gamma": 0.001146, "theta": -1.642, "vega": 1.889, "iv": 0.1420, "bid": 6.6, "ask": 6.8, "mid": 6.7, "volume": 94, "open_interest": 550},
+    {"strike": 7250, "expiry": "20261231", "delta": -0.1001, "gamma": 0.001191, "theta": -1.672, "vega": 1.939, "iv": 0.1415, "bid": 6.9, "ask": 7.0, "mid": 6.95, "volume": 106, "open_interest": 4617},
+    {"strike": 7255, "expiry": "20261231", "delta": -0.1039, "gamma": 0.001237, "theta": -1.700, "vega": 1.989, "iv": 0.1394, "bid": 7.1, "ask": 7.3, "mid": 7.2, "volume": 848, "open_interest": 33838},
+    {"strike": 7260, "expiry": "20261231", "delta": -0.1078, "gamma": 0.001285, "theta": -1.728, "vega": 2.041, "iv": 0.1378, "bid": 7.4, "ask": 7.6, "mid": 7.5, "volume": 28, "open_interest": 474},
+    {"strike": 7265, "expiry": "20261231", "delta": -0.1123, "gamma": 0.001336, "theta": -1.762, "vega": 2.098, "iv": 0.1367, "bid": 7.7, "ask": 7.9, "mid": 7.8, "volume": 41, "open_interest": 1270},
+    {"strike": 7270, "expiry": "20261231", "delta": -0.1172, "gamma": 0.001390, "theta": -1.802, "vega": 2.159, "iv": 0.1353, "bid": 8.0, "ask": 8.2, "mid": 8.1, "volume": 55, "open_interest": 1042},
+    {"strike": 7275, "expiry": "20261231", "delta": -0.1221, "gamma": 0.001445, "theta": -1.839, "vega": 2.219, "iv": 0.1340, "bid": 8.4, "ask": 8.5, "mid": 8.45, "volume": 96, "open_interest": 537},
+    {"strike": 7280, "expiry": "20261231", "delta": -0.1271, "gamma": 0.001502, "theta": -1.873, "vega": 2.279, "iv": 0.1327, "bid": 8.7, "ask": 8.9, "mid": 8.8, "volume": 138, "open_interest": 1566},
+    {"strike": 7285, "expiry": "20261231", "delta": -0.1318, "gamma": 0.001555, "theta": -1.904, "vega": 2.333, "iv": 0.1315, "bid": 9.1, "ask": 9.3, "mid": 9.2, "volume": 110, "open_interest": 706},
+    {"strike": 7290, "expiry": "20261231", "delta": -0.1391, "gamma": 0.001628, "theta": -1.959, "vega": 2.415, "iv": 0.1299, "bid": 9.5, "ask": 9.7, "mid": 9.6, "volume": 171, "open_interest": 686},
+    {"strike": 7295, "expiry": "20261231", "delta": -0.1453, "gamma": 0.001693, "theta": -2.000, "vega": 2.483, "iv": 0.1289, "bid": 9.9, "ask": 10.1, "mid": 10.0, "volume": 158, "open_interest": 2139},
+    {"strike": 7300, "expiry": "20261231", "delta": -0.1518, "gamma": 0.001760, "theta": -2.041, "vega": 2.553, "iv": 0.1275, "bid": 10.3, "ask": 10.5, "mid": 10.4, "volume": 145, "open_interest": 336}
+  ]
+}
